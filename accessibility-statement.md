@@ -9,7 +9,7 @@ layout: layouts/default.njk
 
 This accessibility statement applies to the www.philthompson.co.uk website.
 
-This website is run by PT Digital Services Ltd.
+This website is run by Phil Thompson.
 
 We want as many people as possible to be able to use this website. You should be able to:
 
@@ -51,7 +51,7 @@ The Equality and Human Rights Commission (EHRC) is responsible for enforcing the
 If you’re not happy with how we respond to your complaint, contact the Equality Advisory and Support Service (EASS).
 Technical information about this website’s accessibility
 
-PT Digital Services Ltd is committed to making its websites accessible, in accordance with the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018.
+Phil Thompson is committed to making its websites accessible, in accordance with the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018.
 
 ## Compliance status
 

@@ -7,17 +7,17 @@ layout: layouts/default.njk
 
 # {{ title }}
 
-PT Digital Services Limited ("us", "we", or "our") operates the https://www.philthompson.co.uk website (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
+Phil Thompson ("us", "we", or "our") operates the https://www.philthompson.co.uk website (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
 By using the Service, you agree to the collection and use of information in accordance with this policy.
 
-Our commitment to protecting your privacy is paramount at PT Digital Services Ltd. This Policy sets out when and why we collect personal information, how we use it and how we keep it secure. If you have any queries about this Policy please contact us at 153 Boundary Road, London, N22 6AR email datacontroller@philthompson.co.uk.
+Our commitment to protecting your privacy is paramount at Phil Thompson. This Policy sets out when and why we collect personal information, how we use it and how we keep it secure. If you have any queries about this Policy please contact us at 153 Boundary Road, London, N22 6AR email datacontroller@philthompson.co.uk.
 
 ## Definitions
 
 ### Service (Site)
 
-Service is the https://www.philthompson.co.uk website and content operated by PT Digital Services Ltd
+Service is the https://www.philthompson.co.uk website and content operated by Phil Thompson
 
 ### Personal Data
 
@@ -85,11 +85,11 @@ You can enable or disable location services when you use our Service at any time
 
 #### Use of Cookies
 
-The PT Digital Services Ltd website does not use cookies.
+The Phil Thompson website does not use cookies.
 
 ## Use of data
 
-PT Digital Services Ltd uses the collected data for various purposes:
+Phil Thompson uses the collected data for various purposes:
 
 - To provide and maintain our Service
 - To notify you about changes to our Service
@@ -102,9 +102,9 @@ PT Digital Services Ltd uses the collected data for various purposes:
 
 ## Legal Basis for Processing Personal Data under General Data Protection Regulation (GDPR)
 
-If you are from the European Economic Area (EEA), PT Digital Services Ltd’s legal basis for collecting and using the personal information described in this Privacy Policy depends on the Personal Data we collect and the specific context in which we collect it.
+If you are from the European Economic Area (EEA), Phil Thompson’s legal basis for collecting and using the personal information described in this Privacy Policy depends on the Personal Data we collect and the specific context in which we collect it.
 
-## PT Digital Services Ltd may process your Personal Data because:
+## Phil Thompson may process your Personal Data because:
 
 - We need to perform a contract with you
 - You have given us permission to do so
@@ -113,39 +113,39 @@ If you are from the European Economic Area (EEA), PT Digital Services Ltd’s le
 
 ## Retention of data
 
-PT Digital Services Ltd will retain your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.
+Phil Thompson will retain your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.
 
-PT Digital Services Ltd will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, approximately 50 months, except, when this data is used to strengthen the security or to improve the functionality of our Service, or we are legally obligated to retain this data for longer time periods.
+Phil Thompson will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, approximately 50 months, except, when this data is used to strengthen the security or to improve the functionality of our Service, or we are legally obligated to retain this data for longer time periods.
 
-Volunteer data collected through online forms will be held for at least three months from the last date of interaction with PT Digital Services Ltd.
+Volunteer data collected through online forms will be held for at least three months from the last date of interaction with Phil Thompson.
 Transfer of Data
 
 Your information, including Personal Data, may be transferred to and maintained on computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
 
-PT Digital Services Ltd may also share your data within the PT Digital Services Ltd regional network.
+Phil Thompson may also share your data within the Phil Thompson regional network.
 
 If you are located outside United Kingdom and choose to provide information to us, please note that we transfer the data, including Personal Data, to United Kingdom and process it there.
 
 Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
 
-PT Digital Services Ltd will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organisation or a country unless there are adequate controls in place including the security of your data and other personal information.
+Phil Thompson will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organisation or a country unless there are adequate controls in place including the security of your data and other personal information.
 Disclosure of data
 
 We do not sell, trade or otherwise transfer your personal date to outside third parties.
 
-We do reserve the right to release such personal data to provide you with the product or services you have requested within our PT Digital Services Ltd network.
+We do reserve the right to release such personal data to provide you with the product or services you have requested within our Phil Thompson network.
 
-Non-personal information may be provided to other parties for marketing, advertising or other PT Digital Services Ltd use.
+Non-personal information may be provided to other parties for marketing, advertising or other Phil Thompson use.
 
 ## Disclosure for law enforcement
 
-Under certain circumstances, PT Digital Services Ltd may be required to disclose your Personal Data to enforce our site policies, protect your rights or the rights of others’ property or safety if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
+Under certain circumstances, Phil Thompson may be required to disclose your Personal Data to enforce our site policies, protect your rights or the rights of others’ property or safety if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
 Legal requirements
 
-PT Digital Services Ltd may disclose your Personal Data in the good faith belief that such action is necessary to:
+Phil Thompson may disclose your Personal Data in the good faith belief that such action is necessary to:
 
 - To comply with a legal obligation
-- To protect and defend the rights or property of PT Digital Services Ltd
+- To protect and defend the rights or property of Phil Thompson
 - To prevent or investigate possible wrongdoing in connection with the Service
 - To protect the personal safety of users of the Service or the public
 - To protect against legal liability
@@ -155,7 +155,7 @@ PT Digital Services Ltd may disclose your Personal Data in the good faith belief
 The security of your data is important to us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
 Your Data Protection Rights Under General Data Protection Regulation (GDPR)
 
-If you are a resident of the European Economic Area (EEA), you have certain data protection rights. PT Digital Services Ltd aims to take reasonable steps to allow you to correct, amend, delete, or limit the use of your Personal Data.
+If you are a resident of the European Economic Area (EEA), you have certain data protection rights. Phil Thompson aims to take reasonable steps to allow you to correct, amend, delete, or limit the use of your Personal Data.
 
 If you wish to be informed what Personal Data we hold about you and if you want it to be removed from our systems, please contact us at datacontroller@philthompson.co.uk
 
@@ -171,7 +171,7 @@ The right of restriction. You have the right to request that we restrict the pro
 
 The right to data portability. You have the right to be provided with a copy of the information we have on you in a structured, machine-readable and commonly used format.
 
-The right to withdraw consent. You also have the right to withdraw your consent at any time where PT Digital Services Ltd relied on your consent to process your personal information.
+The right to withdraw consent. You also have the right to withdraw your consent at any time where Phil Thompson relied on your consent to process your personal information.
 
 Please note that we may ask you to verify your identity before responding to such requests.
 
@@ -195,14 +195,14 @@ These third parties have access to your Personal Data only to perform these task
 
 ## Email newsletters
 
-PT Digital Services Ltd email marketing campaigns may contain tracking facilities within the actual email. Subscriber activity is tracked and stored in a database for future analysis and evaluation. Such tracked activity may include; the opening of emails, forwarding of emails, the clicking of links within the email content, times, dates and frequency of activity, and other activity. This information is used to refine future email campaigns and supply the user with more relevant content based around their activity.
+Phil Thompson email marketing campaigns may contain tracking facilities within the actual email. Subscriber activity is tracked and stored in a database for future analysis and evaluation. Such tracked activity may include; the opening of emails, forwarding of emails, the clicking of links within the email content, times, dates and frequency of activity, and other activity. This information is used to refine future email campaigns and supply the user with more relevant content based around their activity.
 External Links – Third Party
 
 Our Service may contain links to other sites that are not operated by us.
 
-Although this website only looks to include quality, safe and relevant external links, users are advised to adopt a policy of caution before clicking any external web links mentioned throughout this website or on PT Digital Services Ltd’s social media channels.
+Although this website only looks to include quality, safe and relevant external links, users are advised to adopt a policy of caution before clicking any external web links mentioned throughout this website or on Phil Thompson’s social media channels.
 
-PT Digital Services Ltd cannot guarantee or verify the contents of any externally linked website despite our best efforts. Users should therefore note they click on external links at their own risk and PT Digital Services Ltd cannot be held liable for any damages or implications caused by visiting any external links mentioned.
+Phil Thompson cannot guarantee or verify the contents of any externally linked website despite our best efforts. Users should therefore note they click on external links at their own risk and Phil Thompson cannot be held liable for any damages or implications caused by visiting any external links mentioned.
 
 ## Changes to this privacy policy
 
@@ -210,4 +210,4 @@ We may update our Privacy policy from time to time. We will notify you of any ch
 
 You are advised to review this Privacy policy periodically for any changes.
 
-PT Digital Services Ltd reserves the right to amend this Privacy policy. The most up to date version will always be available on our website.
+Phil Thompson reserves the right to amend this Privacy policy. The most up to date version will always be available on our website.
