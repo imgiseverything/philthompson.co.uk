@@ -11,7 +11,7 @@ Phil Thompson ("us", "we", or "our") operates the https://www.philthompson.co.uk
 
 By using the Service, you agree to the collection and use of information in accordance with this policy.
 
-Our commitment to protecting your privacy is paramount at Phil Thompson. This Policy sets out when and why we collect personal information, how we use it and how we keep it secure. If you have any queries about this Policy please contact us at 153 Boundary Road, London, N22 6AR email datacontroller@philthompson.co.uk.
+Our commitment to protecting your privacy is paramount at Phil Thompson. This Policy sets out when and why we collect personal information, how we use it and how we keep it secure. If you have any queries about this Policy please contact us at datacontroller@philthompson.co.uk.
 
 ## Definitions
 
@@ -181,7 +181,7 @@ You have the right to complain to a Data Protection Authority about our collecti
 
 By providing us with your personal information, you consent to the collection and use of that information for the purposes and in the manner described in this Privacy Policy. It is easy for you to change or withdraw your communication preferences with us at any time. You can contact us at any time to request changes to how we contact you – or to tell us not to contact you at all. We will always respect your wishes.
 
-We will not contact you for marketing purposes by email or phone unless you have given your prior consent. We will not contact you for marketing purposes by post if you have indicated that you do not wish to be contacted. To change your marketing preferences at any time please contact us at 153 Boundary Road, London, N22 6AR, email datacontroller@philthompson.co.uk. Your personal information is kept private and stored securely. You have the right to ask for a copy of the information we hold about you (for which we may charge a small fee) and to have any inaccuracies in your information corrected. Your information will never be shared with a third party.
+We will not contact you for marketing purposes by email or phone unless you have given your prior consent. We will not contact you for marketing purposes by post if you have indicated that you do not wish to be contacted. To change your marketing preferences at any time please contact us datacontroller@philthompson.co.uk. Your personal information is kept private and stored securely. You have the right to ask for a copy of the information we hold about you (for which we may charge a small fee) and to have any inaccuracies in your information corrected. Your information will never be shared with a third party.
 
 ## Social media
 

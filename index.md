@@ -75,8 +75,13 @@ He is a senior/lead front-end developer with over 20 years experience. Focusing 
 
 - Coding rich single-page-applications (SPAs) with ReactJS and TypeScript and testing with both Cypress/Playwright and React Testing Library
 - Creating responsive and accessible HTML/CSS templates (which load quickly)
-- Building responsive HTML prototypes and design systems or style-guides/pattern libraries
+- Building responsive HTML prototypes and design systems
 - Coding framework-free JavaScript
+
+## AI-assisted engineering
+
+- Using Claude Code to plan, review, and code components and features
+- Using AI to speed up tasks such as Linear ticket writing
 
 [View some projects](/projects/)
 

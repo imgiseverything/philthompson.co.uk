@@ -81,5 +81,4 @@ If we change how the app handles your information, we'll update this page and th
 If you have any questions about this policy or the app, contact:
 
 PIEK Ltd<br>
-153 Boundary Road, London, N22 6AR<br>
 Email: [datacontroller@philthompson.co.uk](mailto:datacontroller@philthompson.co.uk)
