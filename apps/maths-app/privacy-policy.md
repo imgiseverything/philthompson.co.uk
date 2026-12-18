@@ -1,6 +1,6 @@
 ---
-title: Maths App privacy policy
-meta_description: Maths App keeps players' names and results on your device, encrypted. There are no accounts, adverts or tracking, and we never see them. This policy explains what the app stores and how.
+title: Maths Practice App privacy policy
+meta_description: Maths Practice App keeps players' names and results on your device, encrypted. There are no accounts, adverts or tracking, and we never see them. This policy explains what the app stores and how.
 layout: layouts/default.njk
 permalink: "/apps/maths-app/privacy-policy/"
 ---
@@ -9,7 +9,7 @@ permalink: "/apps/maths-app/privacy-policy/"
 
 Last updated: 18 December 2026
 
-This policy explains how Maths App handles your information. It's written for parents and carers, because children may use the app. Maths App is made by Phil Thompson ("we", "us").
+This policy explains how Maths Practice App handles your information. It's written for parents and carers, because children may use the app. Maths Practice App is made by Phil Thompson ("we", "us").
 
 ## In short
 
@@ -54,14 +54,14 @@ Expo uses this to send the right version. It can show us totals, such as how man
 
 ### If you use Expo Go
 
-You can open Maths App inside Expo Go, a separate app made by Expo. Expo Go may collect information of its own, such as your details if you sign in to an Expo account. Expo's [privacy policy](https://expo.dev/privacy) covers this. Maths App doesn't give names or results to Expo Go's makers.
+You can open Maths Practice App inside Expo Go, a separate app made by Expo. Expo Go may collect information of its own, such as your details if you sign in to an Expo account. Expo's [privacy policy](https://expo.dev/privacy) covers this. Maths Practice App doesn't give names or results to Expo Go's makers.
 
 ## Your device's backups
 
 If you back up your device with iCloud or a computer, the backup can include the app's data. It stays encrypted in the backup, and Apple handles iCloud backups under its own privacy policy.
 
 - **iPhone and iPad:** an encrypted backup includes the encryption key, so players and results move to a new device.
-- **Android:** Maths App is left out of Android's backups, so players start again on a new device. If you use Expo Go, its own backup settings apply instead.
+- **Android:** Maths Practice App is left out of Android's backups, so players start again on a new device. If you use Expo Go, its own backup settings apply instead.
 
 ## Deleting your data
 
